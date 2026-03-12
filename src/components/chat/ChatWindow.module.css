@@ -1,0 +1,41 @@
+.window {
+  height: 100svh;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  min-width: 0;
+}
+
+.header {
+  border-bottom: 1px solid var(--color-border);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  background: var(--color-panel);
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 18px;
+  color: var(--color-text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.body {
+  min-height: 0;
+  display: grid;
+  grid-template-rows: 1fr auto;
+}
+
+.typingRow {
+  padding: 0 20px 12px 30px;
+}
+
+@media (max-width: 768px) {
+  .typingRow {
+    padding: 0 12px 12px;
+  }
+}

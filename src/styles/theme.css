@@ -1,0 +1,50 @@
+:root {
+  --font-main: 'IBM Plex Sans', 'Segoe UI', sans-serif;
+  --color-bg: #f7f5ef;
+  --color-panel: #efe8d8;
+  --color-surface: #fffcf4;
+  --color-border: #d4cab6;
+  --color-text: #2c261d;
+  --color-text-soft: #6f6656;
+  --color-accent: #c15a1f;
+  --color-on-accent: #fff8ef;
+  --color-danger: #a10f26;
+  --color-danger-soft: #f7d8de;
+}
+
+[data-theme='dark'] {
+  --color-bg: #151515;
+  --color-panel: #1f1f1f;
+  --color-surface: #272727;
+  --color-border: #3b3b3b;
+  --color-text: #f2eee5;
+  --color-text-soft: #b5ad9f;
+  --color-accent: #f0a53c;
+  --color-on-accent: #281708;
+  --color-danger: #ff7c91;
+  --color-danger-soft: #4f1f2a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  font-family: var(--font-main);
+  background: var(--color-bg);
+  color: var(--color-text);
+}
+
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
+}

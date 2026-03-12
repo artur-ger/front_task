@@ -1,0 +1,62 @@
+.screen {
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+  background:
+    radial-gradient(1200px 500px at 85% -20%, color-mix(in oklab, var(--color-accent) 20%, transparent), transparent),
+    linear-gradient(160deg, var(--color-bg) 0%, var(--color-panel) 100%);
+}
+
+.form {
+  width: min(480px, 100%);
+  border: 1px solid var(--color-border);
+  border-radius: 16px;
+  background: var(--color-surface);
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.08);
+  padding: 20px;
+  display: grid;
+  gap: 14px;
+}
+
+.form h1 {
+  margin: 0 0 4px;
+  color: var(--color-text);
+  font-size: 24px;
+}
+
+.field {
+  display: grid;
+  gap: 8px;
+  color: var(--color-text);
+}
+
+.field input {
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+  padding: 10px;
+  font: inherit;
+  background: var(--color-bg);
+  color: var(--color-text);
+}
+
+.scope {
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  padding: 10px;
+  margin: 0;
+  display: grid;
+  gap: 8px;
+  color: var(--color-text);
+}
+
+.scope legend {
+  padding: 0 6px;
+  color: var(--color-text-soft);
+}
+
+.scope label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
